@@ -5,7 +5,7 @@ import re
 from pathlib import Path
 
 base = Path(__file__).resolve().parent
-source = (base / 'synth.c').read_text(encoding='utf-8')
+source = (base.parent / 'pad22/src/engine.h').read_text(encoding='utf-8')
 template = (base / 'web.html').read_text(encoding='utf-8')
 table = re.search(r'int ch.*?=(.*?);', source)[1]
 chords = json.loads(table.replace('{', '[').replace('}', ']'))

@@ -1,0 +1,24 @@
+Copie nesta pasta arquivos próprios ou autorizados chamados 1.wav, 2.wav e 3.wav.
+WAV RIFF PCM 16 bits, mono ou estéreo, 44.100 ou 48.000 Hz, 1 a 120 s por faixa.
+Para manter sincronismo, exporte todas as faixas com o mesmo início, duração,
+taxa de amostragem e nota de origem. Use trechos sustentados, sem silêncio
+nas pontas. Para sons com ritmo, a emenda encurta o período em 200 a 250 ms.
+No REAPER selecione o mesmo trecho para as três pistas e use File > Render,
+Source > Stems (selected tracks), Bounds > Time selection, WAV PCM 16 bit.
+Se a fonte já traz efeitos, reduza reverb e shimmer globais no console.
+
+base.txt contém o número MIDI da fundamental comum, de 36 a 71.
+Exemplo para a oitava de C3 = 48 (130,81 Hz)
+C 48, Db 49, D 50, Eb 51, E 52, F 53, Gb 54, G 55, Ab 56, A 57, Bb 58, B 59.
+Use o número MIDI, pois alguns teclados nomeiam as oitavas de outra forma.
+Os WAVs são reproduzidos por variação de velocidade. Ao transpor, muda também
+a duração. Use Nota se o áudio já contiver um acorde. Para formar acordes
+com X, Y, L1 e R1, grave uma nota isolada em cada timbre.
+Um arquivo estéreo misturado continua sendo uma só camada.
+
+Reabra o aplicativo após adicionar arquivos. Sem preset salvo, os WAVs válidos
+entram automaticamente no modo Nota e os canais ausentes ficam em mute.
+Sem WAVs válidos, o sintetizador interno permanece disponível. Confira log.txt.
+Com preset salvo, selecione Timbre > WAV em cada voz pelo editor, ajuste
+Oitava para 0, Silenciar para Não e escolha Nota e a fundamental em Tom.
+Para refazer a seleção automática, feche o app e renomeie pad.dat para pad.bak.

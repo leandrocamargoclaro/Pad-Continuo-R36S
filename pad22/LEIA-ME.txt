@@ -1,0 +1,104 @@
+PAD Continuo R36S 2.2
+Aplicativo experimental para ArkOS Linux ARM64, SDL2 e glibc 2.17 ou superior.
+Som estéreo a 48 kHz. Não altera o firmware. Teste no seu console antes
+de usar em uma apresentação. Inicie com volume físico baixo.
+
+INSTALAR OU ATUALIZAR
+1. Desligue o R36S, retire o cartão e faça uma cópia de segurança.
+2. No computador, extraia o ZIP em EASYROMS/ports/. A pasta deverá conter
+   PAD Continuo R36S 2.2.sh e a pasta pad22/ no mesmo nível.
+   No console com um único cartão, use o TF1. O TF2 pode continuar vazio.
+3. Se usava a versão 2.1, mantenha padcamadas/ intacta. Para migrar,
+   copie os seus 1.wav, 2.wav, 3.wav e base.txt de padcamadas/samples/
+   para pad22/samples/. Se quiser recuperar um ajuste antigo, copie também
+   pad.dat de padcamadas/ ou padtrio2/ para pad22/. As 3 bandas antigas
+   são distribuídas pelas 7 novas bandas, com o filtro geral desativado
+   e sustentação em 100%. Confira o resultado antes de salvar.
+4. Ejete o cartão e ligue o R36S com os dois analógicos em repouso.
+   Abra PORTS > PAD Continuo R36S 2.2. Se voltar ao menu, confira
+   pad22/log.txt. Preserve os arquivos da outra versão até testar a nova.
+5. Para desinstalar, guarde seus arquivos de áudio e pad.dat e remova
+   apenas a pasta pad22/ e o atalho PAD Continuo R36S 2.2.sh.
+
+CALIBRAÇÃO
+Siga os 12 passos na tela, usando o direcional digital e deixando os
+analógicos em repouso. Para configurar o filtro, use o analógico direito.
+Mova-o para a DIREITA, solte e deixe centralizar. Em seguida, mova-o
+para CIMA e solte. Pode escolher o esquerdo seguindo os mesmos passos.
+Use sempre o mesmo analógico nas duas direções. B pula esta etapa, com
+ajuste manual na página XY. Para calibrar novamente, abra XY e pressione Y.
+Para refazer os 12 botões, feche o app e renomeie botoes.dat em pad22/.
+
+USO PRINCIPAL
+A inicia o som contínuo ou dispara a soltura. Solte o botão após o toque.
+B percorre Ao vivo > Mixer > Editor > Ao vivo sem interromper o som.
+START salva um ajuste, que será carregado na próxima abertura. O comando
+substitui o ajuste anterior. SELECT no editor recupera o último ajuste.
+Segure START e SELECT juntos para sair. Salve antes de sair.
+O volume físico do R36S é independente do Master e dos medidores digitais.
+
+FILTRO GERAL EM QUALQUER TELA
+Mova o analógico calibrado na horizontal para abrir o cutoff (direita)
+ou fechá-lo (esquerda). Mova para cima para aumentar a ressonância
+ou para baixo para reduzi-la. Diagonais alteram os dois valores.
+Um leve deslocamento regula devagar. No centro, os valores ficam onde
+você os deixou. Há uma zona morta de 20% para reduzir movimentos acidentais.
+O filtro passa-baixas estéreo vai de 60 Hz a 18 kHz, em escala logarítmica.
+A ressonância vai de 0 a 100%. Comece baixa e observe os picos ao subir.
+O filtro atua na soma das três vozes antes do reverb e do shimmer. Os
+filtros individuais continuam ativos. Em XY, X alterna o bypass geral.
+Alterar o cutoff ou a ressonância geral reativa o filtro.
+
+LEITURA DE SINAL
+L e R mostram os canais esquerdo e direito após os efeitos, o equalizador,
+o volume Master e a limitação suave. As barras indicam o nível RMS de
+-60 a 0 dBFS, com integração de cerca de 150 ms. Verde abaixo de -12,
+âmbar entre -12 e -6 e vermelho acima. O traço branco e o número de cada
+canal mostram o pico de amostra com retenção por 0,5 s. '--.-' indica
+que o pico está abaixo do limite numérico. Se os picos ficarem próximos
+de 0 dBFS, reduza o Master na página FX. O reverb pode soar após a soltura.
+
+AO VIVO
+Esquerda e direita descem e sobem um semitom. Baixo e cima descem e
+sobem um tom inteiro. Solte antes do próximo toque. A fundamental vai de
+C2 a B4. A mudança de nota preserva a harmonia selecionada.
+L1 e R1 percorrem Nota, quinta, maior, menor, 7, m7, maj7, m(maj7),
+sus2, sus4, 7sus4, add9, madd9, 9, m9, maj9, dim e m7b5.
+X alterna maior e menor. Em Nota ou Quinta, seleciona maior. Y percorre
+maior > 7 > maj7 > maior ou menor > m7 > m(maj7) > menor. SELECT alterna
+a grafia global entre b e #. A tela usa uma só grafia para as notas
+alteradas, sem correção enarmônica por tonalidade.
+
+MIXER
+B uma vez a partir de Ao vivo. Cima e baixo selecionam o canal.
+L1 e R1 alternam Volume, Cutoff e Ressonância da voz. Esquerda e direita
+ajustam. Y isola a voz, mesmo se estiver muda. Outro Y desfaz o solo.
+X encerra o solo e alterna o mute da voz selecionada. O solo não é salvo.
+SELECT volta a Ao vivo. B edita a voz escolhida.
+
+EDITOR
+B duas vezes a partir de Ao vivo. L1 e R1 mudam a página. Cima e baixo
+selecionam um item. Esquerda e direita alteram o valor. Segure para repetir.
+V1 / V2 / V3  Timbre, volume, oitava relativa, cutoff, ressonância e mute.
+FX            Reverb, shimmer de oitava, cauda e Master.
+ENV           Envelope de amplitude ADSR com gráfico e indicador ao vivo.
+EQ 7          Sete filtros de pico em estéreo. X zera a banda, Y zera tudo.
+XY            Cutoff, ressonância e bypass geral. Y recalibra o analógico.
+Tom           Fundamental, oitava base e harmonia.
+
+Em ENV, A é o ataque até o pico, D é a queda até o nível S de sustentação,
+e R é a soltura ao parar o pad. Os tempos vão de 0,06 a 6,06 s. S é
+um nível de 0 a 100% que permanece até a soltura. O trecho horizontal
+tem largura ilustrativa. A etapa selecionada fica em âmbar. O ponto branco
+mostra a amplitude atual do envelope, sem a cauda do reverb. Para ouvir
+um novo ataque depois de regulá-lo, pare o pad e toque outra vez.
+
+Em EQ 7, cada ganho vai de -12 a +12 dB em passos de 1 dB, com Q de 1,05.
+As frequências centrais são 63, 160, 400, 1.000, 2.500, 6.300 e 16.000 Hz.
+Comece com ganhos em 0 dB. Para comparar o ajuste com o som original,
+salve com START, zere o EQ com Y e recupere com SELECT.
+
+Consulte samples/INSTRUCOES.txt para importar WAV no console. A versão
+Web inclui os seis timbres sintetizados e usa ajustes próprios do navegador.
+Para compilar com Zig a partir de pad22/src, execute
+zig cc -O3 -s -target aarch64-linux-gnu.2.17 trio.c -o ../trio -ldl -lm
