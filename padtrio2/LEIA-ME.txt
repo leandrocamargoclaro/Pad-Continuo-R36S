@@ -1,0 +1,45 @@
+PAD Continuo R36S 2.0 | ArkOS ARM64 com SDL2 e glibc 2.17 ou superior
+Aplicativo experimental. Som estéreo a 48 kHz. Não altera o firmware.
+Com o aparelho desligado, faça backup do TF1 e copie PAD Continuo R36S.sh e
+padtrio2 para EASYROMS/ports/. Preserve a v1 se desejar. Ejete o cartão.
+Abra PORTS > PAD Continuo R36S. Se voltar ao menu, consulte padtrio2/log.txt.
+
+Calibre os 12 botões seguindo a tela. Use o direcional digital, com os
+analógicos em repouso. Para refazer, renomeie botoes.dat com o app fechado.
+Comece com volume físico baixo. O programa inicia em pausa.
+A liga o pad contínuo. Solte A e o som permanece. Outro toque inicia a
+soltura. O reverb termina depois. B alterna Ao vivo e Editar sem parar.
+START salva um preset (substitui o anterior). Ao reabrir, ele é recuperado.
+Segure START e SELECT juntos para sair. Salve antes.
+
+AO VIVO
+Esquerda / direita descem / sobem um semitom. Baixo / cima descem / sobem
+um tom inteiro. Cada toque faz uma mudança. Solte antes de pressionar
+outra direção. Os limites da fundamental são C2 e B4. B3 sobe para C4
+com direita. Na extremidade, o app mantém a nota e avisa.
+L1 / R1 percorrem em ciclo as opções abaixo, para trás / para frente.
+Nota, quinta, maior, menor, 7, m7, maj7, m(maj7), sus2, sus4, 7sus4,
+add9, madd9, 9, m9, maj9, dim, m7b5.
+X alterna maior e menor nas tríades e acordes com sétima. Partindo de
+Nota ou Quinta, seleciona maior. Y percorre maior > 7 > maj7 > maior
+ou menor > m7 > m(maj7) > menor. Em outros tipos, use L1 e R1 para
+escolha precisa. SELECT muda a grafia global entre b e # (não salva).
+A tela mostra as notas da forma básica. Uma mesma grafia é usada para
+todas as notas alteradas, sem correção enarmônica por tonalidade.
+Exemplo em C: C7 = C E G Bb. Cmaj7 = C E G B. Cm7 = C Eb G Bb.
+Use as setas para trocar a fundamental sem mudar o tipo de acorde.
+As notas comuns continuam e as demais entram e saem gradualmente.
+
+EDITAR
+L1 / R1 mudam a página. Cima / baixo escolhem o parâmetro.
+Esquerda / direita ajustam. Mantenha para repetir. SELECT recupera o
+preset salvo. X e Y seguem disponíveis. B retorna à apresentação.
+Vozes 1, 2 e 3 possuem timbre, volume, oitava relativa, filtro passa-baixas,
+ressonância e mute independentes. Espaço ajusta reverb, shimmer de oitava,
+cauda, ataque, soltura e master. EQ / Tom ajusta três bandas, fundamental,
+oitava base e harmonia. Os efeitos e o EQ são globais. A troca de timbre
+é imediata. Para maior suavidade, abaixe o volume da voz antes de trocá-lo.
+Não importa WAV e não recebe MIDI. Teste o áudio no console antes do uso
+ao vivo. Para remover, guarde pad.dat e exclua somente PAD Continuo R36S.sh e
+padtrio2. Para compilar a partir de src com Zig 0.17.1, use
+python -m ziglang cc -O3 -s -target aarch64-linux-gnu.2.17 trio.c -o ../trio -ldl -lm
