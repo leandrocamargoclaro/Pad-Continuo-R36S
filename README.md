@@ -1,38 +1,46 @@
-# PAD Contínuo R36S · PADS 2.4
+# PAD Contínuo R36S · PADS 2.5
 
-O PAD sustenta um som enquanto você toca outro instrumento. Combine até três timbres, mude a tonalidade pelo direcional e regule quanto tempo o som anterior acompanha o próximo. Funciona como aplicativo para R36S com ArkOS e como simulador no navegador.
+O PAD sustenta o acompanhamento enquanto você toca outro instrumento. Combine até três timbres, troque a nota e o acorde pelo direcional e ajuste o filtro com o analógico direito. O aplicativo roda no R36S com ArkOS e também tem um simulador para navegador.
 
-[Manual da versão 2.4](docs/2.4.md) · [Guia ilustrado de instalação em PDF](docs/Guia_Instalacao_PAD_R36S_v2_4.pdf) · [Simulador 2.4 com acesso restrito](https://padtrio-r36s-lc.leandrocamargoclaro.chatgpt.site)
+[Manual da versão 2.5](docs/2.5.md) · [Guia ilustrado em PDF](docs/Guia_Instalacao_PAD_R36S_v2_5.pdf) · [Simulador online 2.5 · acesso restrito](https://padtrio-r36s-lc.leandrocamargoclaro.chatgpt.site)
 
-## Qual versão usar?
+## Qual arquivo usar?
 
-| Versão | Disponibilidade |
+| Versão | Onde encontrar |
 | --- | --- |
-| **2.4 · PADS** | O manual, o PDF e as telas são públicos. O ZIP do console e o HTML offline com as gravações são distribuídos separadamente, em caráter privado. |
-| **2.2 · Síntese** | O código e os arquivos para baixar estão neste repositório. [Instalador do R36S 2.2](instalador/PAD_Continuo_R36S_v2_2.zip) · [Simulador HTML 2.2](https://github.com/leandrocamargoclaro/Pad-Continuo-R36S/raw/main/PAD_Continuo_R36S.html) · [Manual e compilação da 2.2](docs/2.2.md) |
+| **2.5 · PADS** | O manual, as telas e o guia de instalação são públicos. O pacote do console `PAD_Continuo_R36S_PADS_v2_5.zip` e o HTML offline com as gravações têm distribuição privada. |
+| **2.4 · PADS** | [Manual da versão anterior](docs/2.4.md) · [Guia de instalação 2.4](docs/Guia_Instalacao_PAD_R36S_v2_4.pdf) |
+| **2.2 · Síntese** | [Instalador público do R36S](instalador/PAD_Continuo_R36S_v2_2.zip) · [Simulador HTML público](https://github.com/leandrocamargoclaro/Pad-Continuo-R36S/raw/main/PAD_Continuo_R36S.html) · [Código e compilação](docs/2.2.md) |
 
-A opção **Code → Download ZIP** do GitHub baixa os arquivos do repositório. Para instalar a **2.4** no console, use o pacote `PAD_Continuo_R36S_PADS_v2_4.zip`.
+**Code → Download ZIP** baixa o conteúdo público deste repositório. Para instalar a 2.5 com os 26 áudios, use o pacote privado indicado acima.
 
-## Novidades da versão 2.4
+## O que mudou na tela Ao vivo
 
-- **14 timbres PADS** em dois grupos. São 11 gravações em Ré e três em Si menor. O banco Ennui da versão 2.3 continua disponível nas 12 tonalidades.
-- **Mistura em três camadas** com escolha de timbre, volume, oitava, filtro e ressonância por voz. Para mudar só uma voz, edite **V1**, **V2** ou **V3**.
-- **Transições de nota, acorde e timbre** com tempo total de 0,1 a 10 segundos e sobreposição de 0% a 100%. O gráfico mostra a entrada, a saída e o avanço da troca.
-- **Troca de timbre no tom atual** com **Y** na biblioteca do console ou **Manter tom** no simulador.
+![PAD 2.5 tocando Ré com o volume do sistema, o Master, a CPU e os medidores de sinal esquerdo e direito](telas/2.5/inicio.png)
 
-| BIB · Escolha do timbre | Fade · Tempo e sobreposição |
+*Os valores de VOL e CPU na imagem são ilustrativos. O console mostra o Master do PAD em azul e, quando o ArkOS permite a leitura, o volume do aparelho em verde.*
+
+| Controle | Ação na tela inicial |
 | --- | --- |
-| ![Biblioteca PADS em Ré com 01 Pads selecionado](telas/2.4/biblioteca.png) | ![Curvas de saída e entrada com 4 s de duração e 2 s em comum](telas/2.4/fade.png) |
+| Direita / esquerda | Sobe / desce um semitom por toque. |
+| Cima / baixo | Avança / recua entre 18 harmonias, mantendo a nota fundamental. |
+| **L1** ou **X** | Alterna maior e menor. Partindo de **Nota**, o primeiro toque seleciona maior. |
+| **R1** ou **Y** | Percorre as sétimas conforme o acorde atual. |
+| Analógico direito | Direita abre o filtro e esquerda fecha. Cima aumenta a ressonância e baixo diminui. |
+| **A** / **B** | **A** toca ou para. **B** abre o Mixer e outro toque abre o editor. |
+| **SELECT** / **START** | **SELECT** alterna sustenidos e bemóis. **START** salva o ajuste. Segure os dois juntos para sair. |
 
-## Primeiro uso no R36S
+**Experimente em Ré.** Com **01 Pads** em **D** e harmonia **Nota**, pressione **L1** duas vezes e **R1** uma vez. A tela deve indicar **Dm7**. Pressione direita para subir um semitom e esquerda para voltar a **Dm7**.
 
-1. Desligue o console, faça uma cópia de segurança e extraia o pacote 2.4 no computador. Em um aparelho com um só cartão, use o **TF1-OS**. O TF2-GAME pode ficar vazio.
-2. Copie o arquivo `PAD Continuo R36S 2.4.sh` e a pasta completa `pad24/` para **`EASYROMS/ports/`**. Os dois ficam lado a lado. Preserve os jogos e as versões anteriores.
-3. Ejete o cartão, recoloque-o e abra **PORTS → PAD Continuo R36S 2.4**. Siga a calibração da tela.
-4. Comece com volume baixo. Pressione **A** e solte. As barras **L** e **R** devem se mover. Use **esquerda/direita** para transpor um semitom ou **baixo/cima** para transpor um tom inteiro.
-5. Pressione **B** duas vezes e use **L1/R1** até **BIB** ou **Fade**. Em **Fade**, pressione **Y** para experimentar uma transição de 4 segundos com 2 segundos de som conjunto. Volte com **B** e mude a nota.
-6. Pressione **A** outra vez para parar. **START** salva o ajuste. Segure **START + SELECT** para sair.
+No Mixer e no editor, **direita aumenta** e **esquerda diminui** o valor selecionado. A regra vale para os volumes, as sete bandas do EQ, o tom, o tempo de transição e a sobreposição. Em **BIB**, direita escolhe o próximo banco e esquerda volta ao anterior.
 
-[Instalação e migração da 2.3](docs/2.4.md#instalacao) · [Bibliotecas e camadas](docs/2.4.md#bibliotecas) · [Controles e efeitos](docs/2.4.md#controles) · [Simulador](docs/2.4.md#simulador) · [Diagnóstico](docs/2.4.md#diagnostico)
+## Instalação rápida no R36S
 
-**Estado dos testes.** A versão 2.4 foi compilada para Linux ARM64. O motor de áudio e os controles foram testados em ambiente de desenvolvimento e o simulador foi verificado no Chrome. A validação no R36S físico e no Safari continua pendente.
+1. Desligue o console, faça uma cópia de segurança do cartão e extraia o pacote da 2.5 no computador. Reserve 200 MB livres. Com um único cartão, use o **TF1-OS**.
+2. Copie `PAD Continuo R36S 2.5.sh` e a pasta completa `pad25/` lado a lado em `EASYROMS/ports/`. Se já usa a 2.4, mantenha `pad24/` e [recupere o ajuste de som](docs/2.5.md#migracao) antes de ejetar o cartão.
+3. Recoloque o cartão e abra **PORTS → PAD Continuo R36S 2.5**. Configure os 12 comandos e confirme a **direita** na cruz digital. Mova o analógico direito para a direita, solte, aguarde o retorno ao centro e então mova-o para cima e solte.
+4. Comece com o volume físico baixo. Pressione **A** e confira se as barras **L** e **R** se movem. Para refazer a calibração, use **Y** em **Tom** para o direcional ou **Y** em **XY** para o analógico.
+
+[Calibração](docs/2.5.md#calibracao) · [Volume, sinal e CPU](docs/2.5.md#indicadores) · [Controles e efeitos](docs/2.5.md#controles) · [Timbres e camadas](docs/2.5.md#bibliotecas) · [Fade](docs/2.5.md#fade) · [Atalhos do simulador](docs/2.5.md#simulador) · [Diagnóstico](docs/2.5.md#diagnostico)
+
+**Validação da 2.5.** A versão do console foi compilada para Linux ARM64. Os testes por software cobriram o mapa dos controles, os dois eixos do analógico, as 18 harmonias, os bancos e o EQ. O simulador foi testado no Chrome. A validação no R36S físico e no Safari continua pendente.
