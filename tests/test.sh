@@ -1,11 +1,10 @@
 #!/bin/sh
-# Execute in an isolated folder, never touch the user's samples or presets.
 set -eu
 cd "$(dirname "$0")/.."
-source_path="$(pwd)"
-temp_dir="$(mktemp -d)"
-trap 'rm -rf "$temp_dir"' EXIT
-cc -O2 -Wall -Werror tests/engine.c -o "$temp_dir/engine" -ldl -lm
-cd "$temp_dir"
-./engine
-node "$source_path/tests/web.cjs"
+src="$PWD"
+work=$(mktemp -d)
+trap 'rm -rf "$work"' EXIT
+cc -O2 -std=gnu11 -Wall -Wextra -Werror tests/pad26.c -o "$work/pad" -ldl -lm -pthread
+cd "$work"
+./pad
+node "$src/tests/web.cjs"

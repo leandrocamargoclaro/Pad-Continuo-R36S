@@ -1,0 +1,18 @@
+BANCOS OPCIONAIS PADS D E MINOR BM
+O ZIP público não fornece as gravações. Para tocar imediatamente,
+escolha Trio sintetizado em BIB. Para WAVs pessoais comuns, veja samples/.
+
+Os slots usam arquivos WAV PCM estéreo de 16 bits a 44.100 Hz, com
+exatamente 36 s (1.587.600 quadros) e emenda preparada para repetição.
+Copie apenas gravações próprias ou autorizadas para uso local.
+
+PADS D   | origem em Ré
+00.wav  01.wav  02.wav  03.wav  04.wav  05.wav
+06.wav  07.wav  08.wav  09.wav  10.wav
+
+Minor Bm | origem em Si menor
+11.wav  12.wav  13.wav
+
+Reabra o aplicativo após copiar. Em BIB, X usa o tom de origem e Y mantém
+o tom atual. A transposição muda a velocidade de reprodução. Para alternar
+as três camadas de forma independente, selecione Timbre em V1, V2 ou V3.

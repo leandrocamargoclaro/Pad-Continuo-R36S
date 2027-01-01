@@ -1,0 +1,201 @@
+PAD Continuo R36S 2.6
+Aplicativo experimental para ArkOS Linux ARM64, SDL2 e glibc 2.17 ou superior.
+Som estéreo a 48 kHz. Não altera o firmware. Teste no seu console antes
+de usar em uma apresentação. Inicie com volume físico baixo.
+
+INSTALAR OU ATUALIZAR
+1. Desligue o R36S, retire o cartão e faça uma cópia de segurança.
+2. No computador, extraia o ZIP em EASYROMS/ports/. A pasta deverá conter
+   PAD Continuo R36S 2.6.sh e a pasta pad26/ no mesmo nível.
+   No console com um único cartão, use o TF1. O TF2 pode continuar vazio.
+3. O ZIP público usa os timbres internos. Não inclui as gravações
+   dos bancos opcionais. Para tocar, basta o executável com o atalho.
+   Mantenha a versão anterior em pad25/. Se já tiver amostras próprias,
+   copie os seus WAVs e o respectivo base.txt para pad26/samples/.
+   Se usa bancos locais, copie somente os WAVs de pad25/pads/ e de
+   pad25/ennui/ para as respectivas pastas de pad26/. Preserve os nomes.
+   Para reaproveitar o ajuste de som, copie pad25/pad.dat para
+   pad26/pad.dat, desde que os timbres usados estejam disponíveis.
+   A versão 2.6 usa sua própria calibração e salva o novo formato de
+   pad.dat. Guarde o arquivo da 2.5 na pasta antiga, mesmo depois de salvar.
+   Reverb e Eco individuais iniciam em 0% ao carregar o ajuste da 2.5.
+4. Ejete o cartão e ligue o R36S com os dois analógicos em repouso.
+   Abra PORTS > PAD Continuo R36S 2.6. Se voltar ao menu, confira
+   pad26/log.txt. Preserve os arquivos da outra versão até testar a nova.
+5. Para desinstalar, guarde seus arquivos de áudio e pad.dat e remova
+   apenas a pasta pad26/ e o atalho PAD Continuo R36S 2.6.sh.
+
+CALIBRAÇÃO DA VERSÃO 2.6
+1. Com os analógicos em repouso, pressione e solte um botão por vez na
+   ordem mostrada. São 12 comandos, começando pelo direcional digital.
+   Cima, baixo, esquerda, direita, A, B, L1, R1, START, SELECT, X e Y.
+2. Em CONFERIR DIRECIONAL, pressione e solte a DIREITA física na cruz.
+   Se esquerda e direita estavam trocadas, o programa corrige as duas.
+3. Mova o analógico DIREITO para a direita e solte. Aguarde o retorno ao
+   centro. Em seguida, mova o mesmo analógico para cima e solte. B pula
+   esta etapa e deixa o filtro disponível pelos controles da página XY.
+
+Para corrigir os lados, pressione B duas vezes a partir de Ao vivo.
+Use L1 ou R1 até Tom, pressione Y e confirme DIREITA na cruz. Em XY, Y
+refaz a calibração do analógico. Ambos preservam o ajuste do instrumento.
+Para repetir a configuração completa, feche o programa e renomeie
+botoes26.dat e analog26.dat dentro de pad26/. Preserve o arquivo pad.dat.
+
+PRIMEIRO TESTE COM OS TIMBRES INTERNOS
+Em uma instalação nova, sem ajustes salvos nem amostras, o instrumento
+abre em pausa com Veludo, Cordas e Coral. O som inicial é Dó com quinta
+(C5, fundamental C3). Comece com o volume baixo, pressione A e solte.
+Confira as barras L e R. Pressione direita para subir um semitom e
+esquerda para voltar. Pressione A novamente para parar.
+
+TIMBRES E BANCOS OPCIONAIS
+Na tela Ao vivo, pressione B duas vezes. No editor, use L1 ou R1 para
+escolher V1, V2 ou V3. Em Timbre, use esquerda e direita para escolher
+Veludo, Cordas, Coral, Vidro, Orgao ou Analogico. Ajuste o volume e
+deixe Silenciar em Nao. Para trazer áudio próprio, consulte
+samples/INSTRUCOES.txt. START salva um ajuste e B volta ao vivo.
+
+Em BIB, a opção Trio sintetizado funciona sem arquivos de áudio.
+Use esquerda ou direita para escolher Trio. X ou Y aplica o trio.
+Os bancos PADS D, Minor Bm e Ennui exigem WAVs externos nos formatos
+descritos em pads/BIBLIOTECA.txt e ennui/BIBLIOTECA.txt. Se tentar
+aplicar um timbre ausente, o aplicativo avisa e preserva o som atual.
+
+Os avisos de arquivos ausentes no log referem-se aos bancos opcionais.
+Para usar uma cópia local de um banco compatível, feche o aplicativo,
+faça backup e copie apenas os WAVs autorizados para o diretório do
+banco. Reabra o aplicativo e selecione o timbre na página BIB.
+
+TRANSIÇÕES DE NOTA, ACORDE E TIMBRE
+No editor, use L1 ou R1 até Fade. Se estiver em V1, pressione L1 duas vezes.
+Cima e baixo escolhem Tempo total ou Sobreposição. Use direita para
+aumentar e esquerda para diminuir. Segure para repetir. START salva. B volta ao vivo.
+Tempo total varia de 0,1 s até 10,0 s, em passos de 0,1 s.
+Sobreposição varia de 0% até 100%, em passos de 1%. O gráfico mostra
+a saída em verde, a entrada em azul e o intervalo conjunto sombreado.
+A linha branca avança durante a mudança. As regulagens valem a partir
+da próxima troca. Uma nova nota durante o fade inicia a transição seguinte
+a partir dos níveis que os sons atingiram. Para limitar o processamento,
+em trocas muito rápidas o som mais baixo pode terminar em 10 ms.
+
+Exemplo com tempo de 4 s
+  0%    O som anterior sai em 2 s e depois o novo entra em 2 s.
+ 50%    A saída dura 3 s. A entrada começa em 1 s e termina em 4 s.
+        Os sons se sobrepõem por 2 s.
+100%    Os dois fades ocupam os mesmos 4 s, com potência combinada
+        constante para fontes de mesmo nível e sem correlação.
+Na página Fade, X carrega 2 s e 100% (padrão). Y carrega 4 s e 50%.
+Os controles são independentes do ataque e da soltura em ENV, acionados
+com A. A cauda do reverb e o shimmer podem continuar após a saída.
+
+USO PRINCIPAL
+A inicia o som contínuo ou dispara a soltura. Solte o botão após o toque.
+B percorre Ao vivo > Mixer > Editor > Ao vivo sem interromper o som.
+START salva um ajuste, que será carregado na próxima abertura. O comando
+substitui o ajuste anterior. SELECT no editor recupera o último ajuste.
+Segure START e SELECT juntos para sair. Salve antes de sair.
+O volume físico do R36S é independente do Master e dos medidores digitais.
+
+FILTRO GERAL EM QUALQUER TELA
+Mova o analógico calibrado na horizontal para abrir o cutoff (direita)
+ou fechá-lo (esquerda). Mova para cima para aumentar a ressonância
+ou para baixo para reduzi-la. Diagonais alteram os dois valores.
+Um leve deslocamento regula devagar. No centro, os valores ficam onde
+você os deixou. Há uma zona morta de 20% para reduzir movimentos acidentais.
+O filtro passa-baixas estéreo vai de 60 Hz a 18 kHz, em escala logarítmica.
+A ressonância vai de 0 a 100%. Comece baixa e observe os picos ao subir.
+O filtro atua após os efeitos das pistas e antes dos efeitos gerais. Os
+filtros individuais continuam ativos. Em XY, X alterna o bypass geral.
+Alterar o cutoff ou a ressonância geral reativa o filtro.
+
+VOLUME, CPU E BATERIA
+Na tela Ao vivo, a única indicação de volume é o Master do instrumento.
+Regule em FX > Master. O volume físico continua nos botões do console.
+As barras L/R medem o nível do sinal digital após o Master.
+
+BAT informa o nível de carga. O ícone fica âmbar entre 16 e 30% e vermelho
+até 15%. O raio indica carregamento. Sem informação disponível, aparece
+--%. A leitura usa o Linux ou a SDL e é atualizada a cada 5 segundos.
+
+CPU é o uso total do processador, em média entre os núcleos. O programa
+lê /proc/stat aproximadamente uma vez por segundo. O valor fica em âmbar
+a partir de 90%. Dois traços indicam que ainda faltam dados ou que a leitura
+está indisponível.
+
+LEITURA DE SINAL
+L e R mostram os canais esquerdo e direito após os efeitos, o equalizador,
+o volume Master e a limitação suave. As barras indicam o nível RMS de
+-60 a 0 dBFS, com integração de cerca de 150 ms. Verde abaixo de -12,
+âmbar entre -12 e -6 e vermelho acima. O traço branco e o número de cada
+canal mostram o pico de amostra com retenção por 0,5 s. '--.-' indica
+que o pico está abaixo do limite numérico. Se os picos ficarem próximos
+de 0 dBFS, reduza o Master na página FX. O reverb pode soar após a soltura.
+
+AO VIVO
+Direita sobe um semitom por toque e esquerda desce um semitom.
+Cima avança para o próximo acorde e baixo volta ao anterior, mantendo
+a nota fundamental. O ciclo tem 18 posições, incluindo Nota e Quinta.
+Em PADS e Ennui a fundamental percorre as 12 notas na oitava escolhida.
+Na síntese, a transposição atravessa oitavas entre C2 e B4.
+L1 ou X alterna maior e menor. Partindo de Nota ou Quinta, entra em maior.
+R1 ou Y alterna sétimas. Em maior, percorre 7, maj7 e maior. Em menor,
+percorre m7, m(maj7) e menor. No som inicial em Dó com quinta, pressione
+L1 duas vezes para obter Cm e, em seguida, R1 para Cm7.
+SELECT alterna a grafia entre b e #. A tela usa a mesma grafia para as
+notas alteradas. Para ouvir só o timbre gravado, volte ao modo Nota.
+
+MIXER
+B uma vez a partir de Ao vivo. Cima e baixo selecionam o canal.
+L1 e R1 alternam Volume, Cutoff, Ressonância, Reverb e Eco. Direita aumenta
+e esquerda diminui. Y isola a voz, mesmo muda. Outro Y desfaz o solo.
+X encerra o solo e alterna o mute da voz selecionada. O solo não é salvo.
+SELECT volta a Ao vivo. B edita a voz escolhida.
+
+EFEITOS INDEPENDENTES EM V1, V2 E V3
+1. Em Ao vivo, pressione B duas vezes. Selecione V1, V2 ou V3 com L1/R1.
+2. X alterna entre a coluna da voz e a de efeitos. Cima e baixo percorrem
+   as duas colunas. Direita aumenta e esquerda diminui o valor selecionado.
+3. Ajuste os cinco controles da pista e salve com START.
+
+   Reverb   0 a 100%      Intensidade da reverberação da pista.
+   Cauda    0 a 100%      Duração da reverberação dessa pista.
+   Eco      0 a 100%      Volume das repetições.
+   Tempo    50 a 1000 ms  Intervalo entre repetições, em passos de 10 ms.
+   Retorno  0 a 80%       Quantidade de eco que realimenta o atraso.
+
+Com Eco acima de zero e Retorno em 0%, há uma única repetição.
+Para ouvir somente os efeitos das pistas, zere Reverb geral e Shimmer
+em FX. O processamento geral permanece disponível após a soma das vozes.
+Use Y no Mixer para ouvir uma pista em solo. Se a pista está em silêncio,
+confira Silenciar, Volume e o timbre. O solo não fica salvo.
+O tempo do eco é independente do tempo da página Fade.
+
+EDITOR
+B duas vezes a partir de Ao vivo. L1 e R1 mudam a página. Cima e baixo
+selecionam um item. Direita aumenta e esquerda diminui. Segure para
+repetir. A mesma regra vale nos volumes, nas sete bandas de EQ, em Tom
+e em Fade. Em BIB, o direcional horizontal seleciona o banco.
+V1 / V2 / V3  Timbre, volume, oitava relativa, cutoff, ressonância e mute.
+             X alterna a coluna de efeitos independentes de cada pista.
+FX            Reverb geral, shimmer de oitava, cauda geral e Master.
+ENV           Envelope de amplitude ADSR com gráfico e indicador ao vivo.
+EQ 7          Sete filtros de pico em estéreo. X zera a banda, Y zera tudo.
+XY            Cutoff, ressonância e bypass geral. Y recalibra o analógico.
+Tom           Fundamental, oitava e harmonia. Y confere o direcional.
+Fade          Tempo total e sobreposição da mudança de nota ou timbre.
+BIB           Grupos e timbres. X usa a origem e Y mantém o tom.
+
+Em ENV, A é o ataque até o pico, D é a queda até o nível S de sustentação,
+e R é a soltura ao parar o pad. Os tempos vão de 0,06 a 6,06 s. S é
+um nível de 0 a 100% que permanece até a soltura. O trecho horizontal
+tem largura ilustrativa. A etapa selecionada fica em âmbar. O ponto branco
+mostra a amplitude atual do envelope, sem a cauda do reverb. Para ouvir
+um novo ataque depois de regulá-lo, pare o pad e toque outra vez.
+
+Em EQ 7, cada ganho vai de -12 a +12 dB em passos de 1 dB, com Q de 1,05.
+As frequências centrais são 63, 160, 400, 1.000, 2.500, 6.300 e 16.000 Hz.
+Comece com ganhos em 0 dB. Para comparar o ajuste com o som original,
+salve com START, zere o EQ com Y e recupere com SELECT.
+
+Para compilar com Zig a partir de pad26/src, execute
+zig cc -O3 -s -target aarch64-linux-gnu.2.17 trio.c -o ../trio -ldl -lm -pthread

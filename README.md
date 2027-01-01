@@ -1,17 +1,32 @@
-# PAD Contínuo R36S · PADS 2.5
+# PAD Contínuo R36S · PADS 2.6
 
-O PAD sustenta o acompanhamento enquanto você toca outro instrumento. Combine até três timbres, troque a nota e o acorde pelo direcional e ajuste o filtro com o analógico direito. O aplicativo roda no R36S com ArkOS e também tem um simulador para navegador.
+Combine três timbres e sustente um acorde enquanto toca outro instrumento. A versão 2.6 traz **reverb e eco independentes em V1, V2 e V3**, um único indicador de volume Master e a carga da bateria ao lado da CPU.
 
-**[Baixar PAD Contínuo 2.5 para o R36S](https://github.com/leandrocamargoclaro/Pad-Continuo-R36S/raw/main/instalador/PAD_Continuo_R36S_v2_5.zip)** · ZIP de 136,1 KiB · ArkOS ARM64
+**[Baixar o instalador 2.6 para o R36S](https://github.com/leandrocamargoclaro/Pad-Continuo-R36S/raw/main/instalador/PAD_Continuo_R36S_v2_6.zip)** · 147,5 KiB · ArkOS ARM64
 
-[Todas as versões de 2.0 a 2.5](instalador/README.md) · [Manual 2.5](docs/2.5.md) · [Somas SHA-256](SHA256SUMS)
+[Manual ilustrado 2.6](docs/2.6.md) · [Atualizar da 2.5](docs/2.6.md#migracao) · [Baixar simulador HTML 2.6](https://github.com/leandrocamargoclaro/Pad-Continuo-R36S/raw/main/PAD_Continuo_R36S.html) · [Todos os instaladores](instalador/README.md) · [SHA-256](SHA256SUMS)
 
-A versão pública toca com os seis timbres internos e aceita até três WAVs próprios. Os bancos de gravações PADS, Minor e Ennui são opcionais e ficam fora dos ZIPs públicos. Você pode começar a tocar sem baixar nenhum áudio.
+A edição pública inclui seis timbres de síntese. O console aceita até três WAVs próprios e bancos opcionais. Os pacotes públicos e o simulador do repositório funcionam sem gravações externas.
+
+## Como ajustar os efeitos de uma pista
+
+1. Na tela **Ao vivo**, pressione **B** duas vezes. Use **L1/R1** para escolher **V1**, **V2** ou **V3**.
+2. Pressione **X** para ir à coluna **Efeitos da camada**. Escolha **Reverb**, **Cauda**, **Eco**, **Tempo** ou **Retorno** com cima e baixo. Direita aumenta e esquerda diminui.
+3. Para ouvir a pista sozinha, volte com **B**, entre no Mixer com **B** e pressione **Y** na pista. **START** salva o conjunto das três pistas, sem o solo.
+
+| Ao vivo | Editor da pista V2 |
+| --- | --- |
+| ![Master, CPU e carga na tela inicial](telas/2.6/inicio.png) | ![Eco da pista Cordas com intervalo de 350 ms](telas/2.6/pistas.png) |
+
+*Imagens geradas pelo programa. CPU e bateria usam valores de teste.*
+
+**Atalho no Mixer.** Pressione **B** uma vez, selecione a pista com cima e baixo e use **L1/R1** até Reverb ou Eco. Os mesmos valores aparecem no editor. Na página **FX**, deixe Reverb geral e Shimmer em 0% para comparar apenas os efeitos individuais.
 
 ## Downloads e manuais
 
 | Versão | Instalador para o R36S | Documentação |
 | --- | --- | --- |
+| **2.6** | [Baixar ZIP 2.6](https://github.com/leandrocamargoclaro/Pad-Continuo-R36S/raw/main/instalador/PAD_Continuo_R36S_v2_6.zip) | [Manual](docs/2.6.md) · [Guia em PDF](docs/Guia_Instalacao_PAD_R36S_v2_6.pdf) · [Efeitos por pista](docs/2.6.md#efeitos) · [Simulador](https://github.com/leandrocamargoclaro/Pad-Continuo-R36S/raw/main/PAD_Continuo_R36S.html) |
 | **2.5** | [Baixar ZIP 2.5](https://github.com/leandrocamargoclaro/Pad-Continuo-R36S/raw/main/instalador/PAD_Continuo_R36S_v2_5.zip) | [Manual](docs/2.5.md) · [Guia ilustrado da edição com WAVs](docs/Guia_Instalacao_PAD_R36S_v2_5.pdf) |
 | **2.4** | [Baixar ZIP 2.4](https://github.com/leandrocamargoclaro/Pad-Continuo-R36S/raw/main/instalador/PAD_Continuo_R36S_v2_4.zip) | [Manual](docs/2.4.md) · [Guia ilustrado da edição com WAVs](docs/Guia_Instalacao_PAD_R36S_v2_4.pdf) |
 | **2.3** | [Baixar ZIP 2.3](https://github.com/leandrocamargoclaro/Pad-Continuo-R36S/raw/main/instalador/PAD_Continuo_R36S_v2_3.zip) | Banco opcional de 12 notas e instruções no ZIP |
@@ -19,13 +34,9 @@ A versão pública toca com os seis timbres internos e aceita até três WAVs pr
 | **2.1** | [Baixar ZIP 2.1](https://github.com/leandrocamargoclaro/Pad-Continuo-R36S/raw/main/instalador/PAD_Continuo_R36S_v2_1.zip) | Mixer e amostras pessoais |
 | **2.0** | [Baixar ZIP 2.0](https://github.com/leandrocamargoclaro/Pad-Continuo-R36S/raw/main/instalador/PAD_Continuo_R36S_v2.zip) | Síntese em três camadas |
 
-Para instalar, use um ZIP da tabela. **Code → Download ZIP** baixa o repositório completo. Para experimentar no navegador, acesse o [simulador online 2.5 de acesso restrito](https://padtrio-r36s-lc.leandrocamargoclaro.chatgpt.site) ou baixe o [simulador HTML público 2.2](https://github.com/leandrocamargoclaro/Pad-Continuo-R36S/raw/main/PAD_Continuo_R36S.html).
+Use o ZIP da versão escolhida. O botão **Code → Download ZIP** baixa todo o repositório. No computador, abra o HTML da versão 2.6, selecione **Camadas e FX** e pressione **Tocar pad**.
 
-## Tela Ao vivo da versão 2.5
-
-![PAD 2.5 em Dó com quinta usando Veludo, Cordas e Coral na edição pública](telas/2.5/sintese.png)
-
-*A barra Master indica o volume do PAD. A barra VOL aparece quando o ArkOS permite consultar o volume do sistema. A CPU exibe dois traços enquanto aguarda a leitura.*
+## Controles ao vivo
 
 | Controle | Ação na tela inicial |
 | --- | --- |
@@ -43,11 +54,11 @@ No Mixer e no editor, **direita aumenta** e **esquerda diminui** o valor selecio
 
 ## Instalação rápida no R36S
 
-1. Desligue o console, faça uma cópia de segurança do cartão e extraia o pacote da 2.5 no computador. Reserve espaço adicional se for importar WAVs. Com um único cartão, use o **TF1-OS**.
-2. Copie `PAD Continuo R36S 2.5.sh` e a pasta completa `pad25/` lado a lado em `EASYROMS/ports/`. Se já usa a 2.4, mantenha `pad24/` e [recupere o ajuste de som](docs/2.5.md#migracao) antes de ejetar o cartão.
-3. Recoloque o cartão e abra **PORTS → PAD Continuo R36S 2.5**. Configure os 12 comandos e confirme a **direita** na cruz digital. Mova o analógico direito para a direita, solte, aguarde o retorno ao centro e então mova-o para cima e solte.
-4. Comece com o volume físico baixo. Pressione **A** e confira se as barras **L** e **R** se movem. Para refazer a calibração, use **Y** em **Tom** para o direcional ou **Y** em **XY** para o analógico.
+1. Desligue o aparelho, faça uma cópia de segurança do cartão e extraia o [ZIP 2.6](https://github.com/leandrocamargoclaro/Pad-Continuo-R36S/raw/main/instalador/PAD_Continuo_R36S_v2_6.zip). Para um único cartão, use **TF1-OS**.
+2. Copie `PAD Continuo R36S 2.6.sh` e `pad26/` lado a lado em `EASYROMS/ports/`. Quem usa a 2.5 pode copiar o ajuste salvo e os WAVs seguindo a [migração](docs/2.6.md#migracao). Mantenha a versão anterior até conferir o som.
+3. Ejete o cartão, recoloque-o no R36S e abra **PORTS → PAD Continuo R36S 2.6**. Faça a [calibração](docs/2.6.md#calibracao). Comece com volume baixo e pressione **A**.
+4. Observe **Master**, **CPU** e **BAT**. A bateria mostra `--%` quando não há leitura disponível. Os medidores L/R mostram o sinal de saída.
 
-[Calibração](docs/2.5.md#calibracao) · [Volume, sinal e CPU](docs/2.5.md#indicadores) · [Controles e efeitos](docs/2.5.md#controles) · [Timbres e camadas](docs/2.5.md#bibliotecas) · [Fade](docs/2.5.md#fade) · [Atalhos do simulador](docs/2.5.md#simulador) · [Diagnóstico](docs/2.5.md#diagnostico)
+[Indicação de bateria](docs/2.6.md#indicadores) · [Controles](docs/2.6.md#controles) · [Bibliotecas](docs/2.6.md#bibliotecas) · [Fade](docs/2.6.md#fade) · [Simulador](docs/2.6.md#simulador) · [Diagnóstico](docs/2.6.md#diagnostico) · [Compilação e testes](docs/2.6.md#desenvolvimento)
 
-**Validação da 2.5.** A versão do console foi compilada para Linux ARM64. Os testes por software cobriram o mapa dos controles, os dois eixos do analógico, as 18 harmonias, os bancos e o EQ. O simulador foi testado no Chrome. A validação no R36S físico e no Safari continua pendente.
+**Validação.** Testes de áudio e controles em software, execução ARM64 com QEMU e interface web em Chromium e WebKit. A leitura da bateria foi testada com dados simulados. Ainda falta conferir o R36S físico e o Safari em um aparelho Apple.

@@ -1,0 +1,16 @@
+BANCO OPCIONAL DE 12 NOTAS
+O ZIP público não fornece as gravações. Para tocar imediatamente,
+escolha Trio sintetizado em BIB. Para usar WAVs pessoais comuns, consulte
+a pasta samples/. O banco de 12 notas aceita o conjunto completo abaixo.
+
+Formato por arquivo: WAV PCM estéreo, 16 bits, 44.100 Hz e exatamente
+36 s (1.587.600 quadros). A reprodução é circular. Os finais dos trechos
+devem estar preparados para repetir sem estalos. Copie apenas gravações
+próprias ou autorizadas para uso local, mantendo os nomes de arquivo.
+
+00_C.wav    01_Cs.wav    02_D.wav    03_Ds.wav
+04_E.wav    05_F.wav     06_Fs.wav   07_G.wav
+08_Gs.wav   09_A.wav     10_As.wav   11_B.wav
+
+Feche e reabra o PAD. O banco fica disponível quando todos os 12 arquivos
+são reconhecidos. Consulte log.txt na pasta do aplicativo.
