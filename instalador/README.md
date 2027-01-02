@@ -1,5 +1,7 @@
 # Downloads para o R36S com ArkOS
 
+Para testar antes de instalar, [abra o simulador on-line 2.6](https://pad-r36s-simulador.leandrocamargoclaro.chatgpt.site) e clique em **Tocar pad**. [Controles no navegador](../docs/2.6.md#simulador)
+
 **[Baixar o PAD Contínuo 2.6 para o R36S](https://github.com/leandrocamargoclaro/Pad-Continuo-R36S/raw/main/instalador/PAD_Continuo_R36S_v2_6.zip)** · 147,5 KiB · Linux ARM64
 
 Baixe apenas uma versão para começar. Cada ZIP é independente e já inclui o executável, o inicializador, o código-fonte da versão e as instruções. É possível tocar com os sintetizadores internos sem internet e sem baixar áudios.

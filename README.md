@@ -1,10 +1,16 @@
 # PAD Contínuo R36S · PADS 2.6
 
+**[Abrir simulador on-line 2.6](https://pad-r36s-simulador.leandrocamargoclaro.chatgpt.site)** · Safari e Chrome · Sem instalação
+
+No MacBook, abra o link acima com o volume baixo e clique em **Tocar pad**. Quando aparecer **AO VIVO**, use ← e → para mudar de nota e ↑ e ↓ para trocar de acorde. Clique em **Parar pad** para encerrar.
+
+[Controles do simulador](docs/2.6.md#simulador) · [Baixar simulador para uso offline (ZIP)](https://github.com/leandrocamargoclaro/Pad-Continuo-R36S/raw/main/simulador/PAD_Continuo_R36S_2_6_offline.zip)
+
 Combine três timbres e sustente um acorde enquanto toca outro instrumento. A versão 2.6 traz **reverb e eco independentes em V1, V2 e V3**, um único indicador de volume Master e a carga da bateria ao lado da CPU.
 
 **[Baixar o instalador 2.6 para o R36S](https://github.com/leandrocamargoclaro/Pad-Continuo-R36S/raw/main/instalador/PAD_Continuo_R36S_v2_6.zip)** · 147,5 KiB · ArkOS ARM64
 
-[Manual ilustrado 2.6](docs/2.6.md) · [Atualizar da 2.5](docs/2.6.md#migracao) · [Baixar simulador HTML 2.6](https://github.com/leandrocamargoclaro/Pad-Continuo-R36S/raw/main/PAD_Continuo_R36S.html) · [Todos os instaladores](instalador/README.md) · [SHA-256](SHA256SUMS)
+[Manual ilustrado 2.6](docs/2.6.md) · [Atualizar da 2.5](docs/2.6.md#migracao) · [Todos os instaladores](instalador/README.md) · [SHA-256](SHA256SUMS)
 
 A edição pública inclui seis timbres de síntese. O console aceita até três WAVs próprios e bancos opcionais. Os pacotes públicos e o simulador do repositório funcionam sem gravações externas.
 
@@ -26,7 +32,7 @@ A edição pública inclui seis timbres de síntese. O console aceita até três
 
 | Versão | Instalador para o R36S | Documentação |
 | --- | --- | --- |
-| **2.6** | [Baixar ZIP 2.6](https://github.com/leandrocamargoclaro/Pad-Continuo-R36S/raw/main/instalador/PAD_Continuo_R36S_v2_6.zip) | [Manual](docs/2.6.md) · [Guia em PDF](docs/Guia_Instalacao_PAD_R36S_v2_6.pdf) · [Efeitos por pista](docs/2.6.md#efeitos) · [Simulador](https://github.com/leandrocamargoclaro/Pad-Continuo-R36S/raw/main/PAD_Continuo_R36S.html) |
+| **2.6** | [Baixar ZIP 2.6](https://github.com/leandrocamargoclaro/Pad-Continuo-R36S/raw/main/instalador/PAD_Continuo_R36S_v2_6.zip) | [Manual](docs/2.6.md) · [Guia em PDF](docs/Guia_Instalacao_PAD_R36S_v2_6.pdf) · [Efeitos por pista](docs/2.6.md#efeitos) · [Abrir simulador](https://pad-r36s-simulador.leandrocamargoclaro.chatgpt.site) |
 | **2.5** | [Baixar ZIP 2.5](https://github.com/leandrocamargoclaro/Pad-Continuo-R36S/raw/main/instalador/PAD_Continuo_R36S_v2_5.zip) | [Manual](docs/2.5.md) · [Guia ilustrado da edição com WAVs](docs/Guia_Instalacao_PAD_R36S_v2_5.pdf) |
 | **2.4** | [Baixar ZIP 2.4](https://github.com/leandrocamargoclaro/Pad-Continuo-R36S/raw/main/instalador/PAD_Continuo_R36S_v2_4.zip) | [Manual](docs/2.4.md) · [Guia ilustrado da edição com WAVs](docs/Guia_Instalacao_PAD_R36S_v2_4.pdf) |
 | **2.3** | [Baixar ZIP 2.3](https://github.com/leandrocamargoclaro/Pad-Continuo-R36S/raw/main/instalador/PAD_Continuo_R36S_v2_3.zip) | Banco opcional de 12 notas e instruções no ZIP |
@@ -34,7 +40,7 @@ A edição pública inclui seis timbres de síntese. O console aceita até três
 | **2.1** | [Baixar ZIP 2.1](https://github.com/leandrocamargoclaro/Pad-Continuo-R36S/raw/main/instalador/PAD_Continuo_R36S_v2_1.zip) | Mixer e amostras pessoais |
 | **2.0** | [Baixar ZIP 2.0](https://github.com/leandrocamargoclaro/Pad-Continuo-R36S/raw/main/instalador/PAD_Continuo_R36S_v2.zip) | Síntese em três camadas |
 
-Use o ZIP da versão escolhida. O botão **Code → Download ZIP** baixa todo o repositório. No computador, abra o HTML da versão 2.6, selecione **Camadas e FX** e pressione **Tocar pad**.
+Para instalar no console, use o ZIP da versão escolhida na tabela. O botão **Code → Download ZIP** baixa todo o repositório.
 
 ## Controles ao vivo
 
@@ -59,6 +65,6 @@ No Mixer e no editor, **direita aumenta** e **esquerda diminui** o valor selecio
 3. Ejete o cartão, recoloque-o no R36S e abra **PORTS → PAD Continuo R36S 2.6**. Faça a [calibração](docs/2.6.md#calibracao). Comece com volume baixo e pressione **A**.
 4. Observe **Master**, **CPU** e **BAT**. A bateria mostra `--%` quando não há leitura disponível. Os medidores L/R mostram o sinal de saída.
 
-[Indicação de bateria](docs/2.6.md#indicadores) · [Controles](docs/2.6.md#controles) · [Bibliotecas](docs/2.6.md#bibliotecas) · [Fade](docs/2.6.md#fade) · [Simulador](docs/2.6.md#simulador) · [Diagnóstico](docs/2.6.md#diagnostico) · [Compilação e testes](docs/2.6.md#desenvolvimento)
+[Indicação de bateria](docs/2.6.md#indicadores) · [Controles](docs/2.6.md#controles) · [Bibliotecas](docs/2.6.md#bibliotecas) · [Fade](docs/2.6.md#fade) · [Guia do simulador](docs/2.6.md#simulador) · [Diagnóstico](docs/2.6.md#diagnostico) · [Compilação e testes](docs/2.6.md#desenvolvimento)
 
 **Validação.** Testes de áudio e controles em software, execução ARM64 com QEMU e interface web em Chromium e WebKit. A leitura da bateria foi testada com dados simulados. Ainda falta conferir o R36S físico e o Safari em um aparelho Apple.
